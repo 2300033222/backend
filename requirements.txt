@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+motor
+python-dotenv
+passlib[bcrypt]
+python-jose[cryptography]
+fastapi-mail
+pydantic[email]
+gunicorn
+aiohttp
+fastapi-mail
+pip install requests
+pip install google-generativeai
